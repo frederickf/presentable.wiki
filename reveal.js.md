@@ -1,3 +1,69 @@
+# Nested slides
+
+Nested section tags will be included as sub-titles in the generated table of contents
+
+An exception to the "Untitled Slide" rule from the Basics section is a stack of slides with a [main heading](https://github.com/hakimel/reveal.js/issues/651
+):
+
+```
+<section>
+    <h2>table of contents title</h2>
+    <section>
+        <p>No title</p>
+    </section>
+</section>
+```
+
+In this scenario, the first nested section tag does not have a title, so it will be omitted from the TOC and the main heading will be used instead.
+
+# Installation
+The following instructions apply to reveal.js >= 1.5. 
+
+## 1. Place the following in the `<head>` tag
+```
+<link rel="stylesheet" href="path/to/presentable.css">
+```
+
+### 2. Modify the first `<section>` tag to look like this
+```
+<section>
+    <section>
+        <h1>Your Presentation Title Here</h1>
+        <!-- Depending  on your version of reveal.js you may also
+        have a script tag in this section -->
+    </section>
+    <section>
+        <h2>Table of Contents</h2>
+        <nav id="presentable-toc" class="revealjs"></nav>
+    </section>
+</section>
+```
+
+### 3.Put the icon code below the .slides `<div>`
+```
+</div><!--this is the closing .slides div-->
+
+<aside id="presentable-icon" class="revealjs">
+    <a title="Table of Contents" href="#/0/1">
+        <img alt="Table of Contents" src="path/to/revealjs.png"/>
+    </a>
+</aside>
+```
+
+### 4. Use Reveal.initialize() to extend the presentation framework.
+Initialization is done with a callback function.
+```
+Reveal.initialize({
+    // Other configs...
+    dependencies: [
+        // Not all dependencies shown...
+        { src: 'lib/js/data-markdown.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
+        // presentable.js must come after data-markdown.js
+        { src: 'path/to/presentable.js', callback: function() { presentable.toc({framework: "revealjs"}); } }
+    ]
+});
+```
+
 # Instructions for older versions of Reveal.js < 1.5
 
 The following are instructions for adding Presentable JavaScript. The HTML and CSS instructions don't vary for the different versions and can be found in the regular documentation.
