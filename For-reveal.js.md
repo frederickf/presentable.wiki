@@ -1,3 +1,5 @@
+Refer to https://github.com/hakimel/reveal.js/ for more information about this presentation framework.
+
 # Nested slides
 
 Nested section tags will be included as sub-titles in the generated table of contents
