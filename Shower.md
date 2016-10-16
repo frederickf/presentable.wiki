@@ -1,3 +1,5 @@
+Refer to https://github.com/shower/shower for information about this presentation framework.
+
 # Installation
 
 **1. Place the following in the `<head>` tag**
