@@ -2,7 +2,7 @@
 
 Nested section tags will be included as sub-titles in the generated table of contents
 
-An exception to the "Untitled Slide" rule from the Basics section is a stack of slides with a [main heading](https://github.com/hakimel/reveal.js/issues/651
+An exception to the "Untitled Slide" rule from the Home page is a stack of slides with a [main heading](https://github.com/hakimel/reveal.js/issues/651
 ):
 
 ```
