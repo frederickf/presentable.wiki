@@ -1,5 +1,3 @@
-# Basics
-
 The following applies to all presentation frameworks. Refer to the navigation to the right for presentation specific documentation, including installation instructions.
 
 Presentable will turn any a "title" tag into an entry in the table of contents. By default, a "title" is any HTML element that meets the following requirements:
