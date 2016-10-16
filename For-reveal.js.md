@@ -66,7 +66,7 @@ Reveal.initialize({
 });
 ```
 
-# Instructions for older versions of Reveal.js < 1.5
+# Instructions for reveal.js < 1.5
 
 The following are instructions for adding Presentable JavaScript. The HTML and CSS instructions don't vary for the different versions and can be found in the regular documentation.
 
