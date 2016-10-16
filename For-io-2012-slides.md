@@ -1,1 +1,1 @@
-https://github.com/search?utf8=✓&q=io-2012-slides&type=Repositories
+This presentation framework was released by engineers at Google. Since the closing of Google Code I'm not aware of an official repository. I have found forks of it on github: https://github.com/search?utf8=✓&q=io-2012-slides&type=Repositories
