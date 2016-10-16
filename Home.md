@@ -1,30 +1,20 @@
-# Instructions for older versions of Reveal.js < 1.5
+# Basics
 
-The following are instructions for adding Presentable JavaScript. The HTML and CSS instructions don't vary for the different versions and can be found in the regular documentation.
+The following applies to all presentation frameworks. Refer to the navigation to the right for presentation specific documentation, including installation instructions.
 
-## JavaScript
-**Versions <= 1.3**
+Presentable will turn any a "title" tag into an entry in the table of contents. By default, a "title" is any HTML element that meets the following requirements:
+* It is an `<h1>`, `<h2>`, `<h3>`, or
+* any tag marked with the .presentable-title class
 
-Place the following towards the bottom of the presentation source code file with the other &lt;script&gt; tags: 
+The first eligible element in the DOM will be the table of contents title
 
-`<script src="path/to/presentable.js"></script>`
-
-**Version 1.4**
-
-Use head.js() to load presentable.js by adding 'path/to/presentable.js' as demonstrated below: 
 ```
-head.js( !document.body.classList ? 'lib/js/classList.js' : null )
-.js( 'js/reveal.js', 'path/to/presentable.js', function() {
+<section>
+    <h1>This will be the title in the table of contents</h1>
+    <h2>This will not</h2>
+</section>
 ```
 
-## Initialization
-**Version <= 1.4**
-Place presentable.toc() before Reveal.initialize()
-```
-presentable.toc({
-    framework: "revealjs"
-});
+Every slide should have a "title" or it will be assigned the title "Untitled Slide" in the table of contents. However, untitled slides can be omitted from the table of contents by using the "hideNoTitle" option. There is also an option to change the default untitled slide text.
 
-Reveal.initialize({...
-```
-The table of contents HTML must be in the DOM before Reveal is initialized so that the fancy roling effect will be applied to the links in the table of contents.
+Press the `t` key navigate back to the TOC from anywhere in the presentation. This option is configurable.
