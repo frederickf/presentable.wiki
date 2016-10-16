@@ -19,12 +19,12 @@ In this scenario, the first nested section tag does not have a title, so it will
 # Installation
 The following instructions apply to reveal.js >= 1.5. 
 
-## 1. Place the following in the `<head>` tag
+**1. Place the following in the `<head>` tag**
 ```
 <link rel="stylesheet" href="path/to/presentable.css">
 ```
 
-### 2. Modify the first `<section>` tag to look like this
+**2. Modify the first `<section>` tag to look like this**
 ```
 <section>
     <section>
@@ -39,7 +39,7 @@ The following instructions apply to reveal.js >= 1.5.
 </section>
 ```
 
-### 3.Put the icon code below the .slides `<div>`
+**3.Put the icon code below the .slides `<div>`**
 ```
 </div><!--this is the closing .slides div-->
 
@@ -50,7 +50,7 @@ The following instructions apply to reveal.js >= 1.5.
 </aside>
 ```
 
-### 4. Use Reveal.initialize() to extend the presentation framework.
+**4. Use Reveal.initialize() to extend the presentation framework.**
 Initialization is done with a callback function.
 ```
 Reveal.initialize({
