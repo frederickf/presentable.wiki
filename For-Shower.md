@@ -39,3 +39,12 @@ Refer to https://github.com/shower/shower for information about this presentatio
     })
 </script>
 ```
+Newer versions of shower load based on DomContentLoaded, making coordination difficult. If you call `presentable.toc` right away it will parse the presentation before Shower has added the slide `id` attributes. To work around that the following code will delay the execution of `presentable.toc`. It's not pretty, but it works.
+```
+window.setTimeout(function() {
+    presentable.toc({
+        framework: "shower"
+    })
+}, 250)
+```
+You can increase `250` to suit the loading time of your presentation.
