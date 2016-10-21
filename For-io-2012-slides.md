@@ -1,5 +1,9 @@
 This presentation framework was released by engineers at Google. Since the closing of Google Code I'm not aware of an official repository. I have found forks of it on github: https://github.com/search?utf8=✓&q=io-2012-slides&type=Repositories
 
+# Defaults
+* [reload: true](https://github.com/frederickf/presentable/tree/develop#reload)
+  * Presentable needs to force a reload navigate to a slide.
+
 # Installation
 
 **1. Place the following in the `<head>` tag**
