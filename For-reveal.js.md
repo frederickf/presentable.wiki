@@ -1,5 +1,12 @@
 Refer to https://github.com/hakimel/reveal.js/ for more information about this presentation framework.
 
+# Defaults
+
+* [urlHash: '#/'](https://github.com/frederickf/presentable/tree/develop#urlhash)
+  * For some reason reveal.js puts a `/` after the `#`.
+* [pageDivider: '.'](https://github.com/frederickf/presentable/tree/develop#pagedivider)
+  * This is the default value reveal.js uses to [separate pages](https://github.com/hakimel/reveal.js#slide-number).
+
 # Nested slides
 
 Nested section tags will be included as sub-titles in the generated table of contents
